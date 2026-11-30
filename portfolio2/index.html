@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Shyam Sundar Jha, B.Tech CSE student and full-stack developer">
+  <title>Shyam Sundar Jha | Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;700;800&family=Nunito+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header" id="home">
+  <nav class="nav">
+    <a href="#home" class="brand" aria-label="Shyam Sundar Jha, home">
+      <svg viewBox="0 0 64 64" width="46" height="46" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#ff4d6d"/><stop offset=".55" stop-color="#ffc233"/><stop offset="1" stop-color="#00c2a8"/></linearGradient></defs>
+        <rect width="64" height="64" rx="18" fill="url(#g)"/>
+        <text x="32" y="43" text-anchor="middle" font-family="Sora, sans-serif" font-weight="800" font-size="28" fill="#24157a">SJ</text>
+      </svg>
+      <span>Shyam Sundar Jha</span>
+    </a>
+    <ul>
+      <li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li><li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+  <div class="hero">
+    <p class="hello">B.Tech CSE student | Full-stack developer | AI builder</p>
+    <h1>I build web apps and AI prototypes that solve real problems.</h1>
+    <div class="actions">
+      <a href="#projects" class="btn btn-main">View my projects</a>
+      <a href="resume/resume.pdf" download class="btn btn-ghost">Download resume</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section id="about" class="section about">
+    <img src="images/profile.jpg" alt="Shyam Sundar Jha in a navy blazer" class="photo">
+    <div>
+      <h2>About me</h2>
+      <p>I am Shyam Sundar Jha, a third-year B.Tech Computer Science and Engineering student at Dr. Sudhir Chandra Sur Institute of Technology &amp; Sports Complex, Kolkata.</p>
+      <p>I enjoy building full-stack applications and AI prototypes, from REST APIs and databases to the React screens people actually use.</p>
+      <ul class="facts">
+        <li>Kolkata, West Bengal</li><li>Expected graduation 2028</li><li>Strong in C, C++ and JavaScript</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="skills" class="section band">
+    <h2>Skills</h2>
+    <div class="skill-grid">
+      <div class="skill-group c1"><h3>Languages</h3><ul><li>C</li><li>C++</li><li>JavaScript</li><li>Python </li><li>Java (basic)</li></ul></div>
+      <div class="skill-group c2"><h3>Web and backend</h3><ul><li>React.js</li><li>Node.js</li><li>Express.js</li><li>REST APIs</li><li>HTML</li><li>CSS</li></ul></div>
+      <div class="skill-group c3"><h3>Databases</h3><ul><li>MongoDB</li><li>PostgreSQL</li><li>SQL </li><li>pgvector</li></ul></div>
+      <div class="skill-group c4"><h3>AI and tools</h3><ul><li>LLM integration</li><li>Embeddings</li><li>Vector search</li><li>YOLO</li><li>Git and GitHub</li><li>Postman</li><li>VS Code</li></ul></div>
+      <div class="skill-group c5"><h3>Core subjects</h3><ul><li>Data Structures and Algorithms</li><li>OOP</li><li>DBMS</li><li>Operating Systems</li></ul></div>
+      <div class="skill-group c6"><h3>Soft skills</h3><ul><li>Communication</li><li>Team collaboration</li><li>Problem solving</li><li>Decision making</li><li>Adaptability</li></ul></div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects">
+      <article class="card">
+        <div class="banner p2"><span>Music Platform</span></div>
+        <div class="body">
+          <h3>Spotify-Style Music Platform</h3>
+          <p>A full-stack music app with separate roles: artists create tracks and albums, listeners browse and play. I designed the REST APIs and MongoDB schema and built the React interface.</p>
+          <p class="tags">Node.js | Express.js | MongoDB | React.js</p>
+          <a href="https://github.com/ShyamSundarJha/SpotifyBackend" target="_blank" rel="noopener" class="link">View on GitHub</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="banner p3"><span>AI Drone</span></div>
+        <div class="body">
+          <h3>AI Drone System</h3>
+          <p>A team-of-6 drone vision project using YOLO for real-time object detection, aimed at forest-fire and landslide monitoring and movement detection with alerts to a control office. I built the React frontend and gave the final presentation.</p>
+          <p class="tags">Python | YOLO | React.js</p>
+          <a href="https://github.com/ShyamSundarJha/AI-DRONE" target="_blank" rel="noopener" class="link">View on GitHub</a>
+        </div>
+      </article>
+      <article class="card">
+        <div class="banner p4"><span>Bank Ledger</span></div>
+        <div class="body">
+          <h3>Bank Ledger System</h3>
+          <p>Simulates online banking end to end: registration with email confirmation, money transfers and a transaction-history view, backed by REST APIs and MongoDB.</p>
+          <p class="tags">Node.js | Express.js | MongoDB | React.js</p>
+        </div>
+      </article>
+    </div>
+</section>
+
+  <section id="resume" class="section resume">
+    <h2>Resume</h2>
+    <p>See my education, skills and projects on one page.</p>
+    <a href="resume/resume.pdf" download class="btn btn-main">Download resume (PDF)</a>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Contact</h2>
+    <ul class="contact">
+      <li>Email: <a href="mailto:shyamsundarjha58@gmail.com">shyamsundarjha58@gmail.com</a></li>
+      <li>Phone: <a href="tel:+919123053735">+91 91230 53735</a></li>
+      <li>Location: Kolkata, West Bengal</li>
+      <li><a href="https://www.linkedin.com/in/shyam-sundar-jha-b409ab277" target="_blank" rel="noopener">LinkedIn</a> | <a href="https://github.com/ShyamSundarJha" target="_blank" rel="noopener">GitHub</a></li>
+    </ul>
+  </section>
+</main>
+
+<footer class="footer">
+  <p>&copy; <span id="year"></span> Shyam Sundar Jha. All rights reserved.</p>
+  <p><a href="https://github.com/ShyamSundarJha" target="_blank" rel="noopener">GitHub</a> | <a href="https://www.linkedin.com/in/shyam-sundar-jha-b409ab277" target="_blank" rel="noopener">LinkedIn</a> | <a href="#home">Back to top</a></p>
+</footer>
+
+<button id="chat-toggle" class="chat-toggle" aria-label="Open chat helper">Chat</button>
+<section id="chat-box" class="chat-box" hidden aria-label="Portfolio helper">
+  <div class="chat-head">Ask about this portfolio</div>
+  <div id="chat-log" class="chat-log" aria-live="polite"></div>
+  <div class="chat-quick" id="chat-quick"></div>
+  <div class="chat-form">
+    <input id="chat-input" type="text" placeholder="Type a question" aria-label="Your question">
+    <button id="chat-send">Send</button>
+  </div>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
